@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Currently studying mechanical engineering, I enjoy CADing interactive systems for the various projects in my student project team, CUP Robotics. I am currently on the hunt for an internship for the summer of 2027.
