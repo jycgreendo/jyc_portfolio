@@ -11,21 +11,21 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Studying for a bachelors in mechanical engineering, I am looking for an internship for the summer of 2026 that will expand on my technical experience in robotic systems.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Mechanical Engineering*  
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** Autodesk Fusion 360, Autodesk AutoCAD, SolidWorks, Revit  
+- **Programming:** Python  
+- **Tools:** 3D Printing, Laser Cutting, shop-trained  
 
 ---
 
@@ -51,7 +51,9 @@ One or two sentences: what you are studying, and what you are looking for next.
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Mechanical subteam member of Cornell CUP Robotics project team
+- Business subteam member of Cornell CUP Robotics project team
+- Business Operations subteam member of Cornell Custom Silicon System (C2S2) project team
 
 ---
 
