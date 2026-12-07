@@ -45,11 +45,11 @@ If compressor speed and volumetric effciency remained unchanged, the compressor 
 
 ![Photo of volumetric displacement calculations]({{ "/assets/images/refrig/refrig-partD3.png" | relative_url }}){: .inline-image-c}
 
-The compressor power increased from $\dot{W}_{c,134a}$ = 1.79 kW to $\dot{W}_{c,yf}$ = 1.969 kW.
+The compressor power increased from 1.79 kW to 1.969 kW.
 
-The cooling COP decreased from ${COP}_{134a}$ = 3.63 to ${COP}_{yf}$ = 3.301.
+The cooling COP decreased from 3.63 to 3.301.
 
-The condensor heat rejection requirement increased slightly from $\dot{Q}_{c,134a}$ = 8.29 kW to $\dot{Q}_{c,yf}$ = 8.469 kW. 
+The condensor heat rejection requirement increased slightly from 8.29 kW to 8.469 kW. 
 
 Both operating pressures change. The evaporator pressure changed from 3.626 bars to 3.73 bars, constituting a 2.87% increase. The condensor pressure changed from 12.189 bars to 13.02 bars, constituting a 6.82% increase.
 
