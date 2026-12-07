@@ -3,33 +3,55 @@ layout: project
 title: Automobile Air-Conditioning System
 description: MAE 2210 (Thermodynamics) portfolio project; refrigerant conversion from R-134a to R-1234yf
 technologies:
-  - None
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/aircon-car.jpg
 imagealt: Visualization of airflow from air conditioner from car. 
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+## The Situation
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a. The redesigned system must provide the same evaporator cooling capacity while operating at the same evaportator temperature. First, a complete R-134a baseline is specified. You will then use the supplied R-1234yf property tables to determine the operating conditions and the performance of the replacement system. 
 
+## My Approach
+### Part A: Determine the R-1234yf operating pressures
 
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+When calculating the following, I referred to the supplied R-1234yf property table. Specifically, I looked for the saturation pressures at the specified temperatures.
 
+![Photo of R-1234yf pressure calculations]({{ "/assets/images/refrig/refrig-partA.png" | relative_url }}){: .inline-image-c}
 
-This is how I solved the problem:
+The compressor pressure for R-134a is greater than the calculated compressor ratio, with values of 3.64 to 3.491 respectively.
 
-```python
-import numpy as np
-import matplotlib.pyplot as plt
+### Part B: Determine the thermodynamic states
 
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
-```
+Given that the inital temperature of R-1234yf was 5°C as a saturated vapor, I referenced the supplied R-1234yf property table with that information in mind. 
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+![Photo of calculations for part B]({{ "/assets/images/refrig/refrig-partB.png" | relative_url }}){: .inline-image-c}
 
+![Photo of table of calculated properties]({{ "/assets/images/refrig/refrig-partB-table.png" | relative_url }}){: .inline-image-c}
+
+### Part C: Calculate R-1234yf system performance
+
+![Photo of calculations for part B]({{ "/assets/images/refrig/refrig-partC.png" | relative_url }}){: .inline-image-c}
+
+![Photo of table of calculated properties]({{ "/assets/images/refrig/refrig-partC-table.png" | relative_url }}){: .inline-image-c}
+
+### Part D: Evaluate the conversion 
+
+The mass flow rate of R-134a versus R-1234yf changed by a 33.17% increase.
+
+The volumetric flow rate at the compressor inlet with R-134a versus R-1234yf changed by 12.38% increase.
+
+If compressor speed and volumetric effciency remained unchanged, the compressor displament with R-1234yf must be 1.141 times greater than the compressor displament with R-134a in order to maintain the same cooling capacity.
+
+![Photo of volumetric displacement calculations]({{ "/assets/images/refrig/refrig-partD3.png" | relative_url }}){: .inline-image-c}
+
+The compressor power increased from $\dot{W}_{c,134a}$ = 1.79 kW to $\dot{W}_{c,yf}$ = 1.969 kW.
+
+The cooling COP decreased from ${COP}_{134a}$ = 3.63 to ${COP}_{yf}$ = 3.301.
+
+The condensor heat rejection requirement increased slightly from $\dot{Q}_{c,134a}$ = 8.29 kW to $\dot{Q}_{c,yf}$ = 8.469 kW. 
+
+Both operating pressures change. The evaporator pressure changed from 3.626 bars to 3.73 bars, constituting a 2.87% increase. The condensor pressure changed from 12.189 bars to 13.02 bars, constituting a 6.82% increase.
+
+Different refrigerants may have different densities and enthalpy changes that may require differing compressor and expansion valves that can handle those changes. While it depends on the situation, given the minimal calculated percentage difference, especially between the pressures, the same system used for the R-134a refrigerant may also work for the R-1234yf refrigerant with minor tweaks.
 

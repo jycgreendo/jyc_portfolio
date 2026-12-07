@@ -23,7 +23,7 @@ Studying for a bachelors in mechanical engineering, I am looking for an internsh
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, Autodesk AutoCAD, SolidWorks, Revit  
+- **Software:** Autodesk Fusion 360, Autodesk AutoCAD, Onshape, Revit  
 - **Programming:** Python  
 - **Tools:** 3D Printing, Laser Cutting, shop-trained  
 
