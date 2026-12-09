@@ -10,7 +10,7 @@ imagealt: Photograph of Brooklyn Bridge during sunset
 
 The goal is to construct a pedestrian bridge over a narrow gorge. The goal of this project was to minimize material use while ensuring pedestrian safety.
 
-![Image of truss bridge types]({{ "/assets/images/bridge/truss bridge types.jpg" | relative_url }}){: .inline-image-c}
+![Image of truss bridge types]({{ "/assets/images/bridge/truss bridge types.png" | relative_url }}){: .inline-image-c}
 
 For simplicity, I chose the Pratt truss because it is commonly used as a steel bridge and because it is symmetrical. 
 
@@ -44,13 +44,13 @@ I then calculated for P critical to check that the FOS still applied even despit
 
 Another design requirement was that the bridge could not deflect more than 25 mm. By doing unit force analysis, I solved for the minimum cross sectional area.
 
-![Cross sectional calculations]({{ "/assets/images/bridge/cross-seciton.png" | relative_url }}){: .inline-image-c}
+![Cross sectional calculations]({{ "/assets/images/bridge/cross-section.png" | relative_url }}){: .inline-image-c}
 
 Given that the minimum area was less than the calculated area for compression indicates that it is still better to use the compression minimum area for my future calculations. 
 
 ## Weight Considerations
 
-![total weight]({{ "/assets/images/bridge/Stress weight-calc.png" | relative_url }}){: .inline-image-c}
+![total weight]({{ "/assets/images/bridge/weight-calc.png" | relative_url }}){: .inline-image-c}
 
 Because Pratt trusses typically are built out of steel, it makes sense to use the density of steel to calculate the total weight of all the members that would make up the total bridge. This includes not only the front, but also the back of the bridge as well as the members that make up the width of it. 
 
